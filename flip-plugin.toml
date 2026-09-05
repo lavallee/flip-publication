@@ -1,0 +1,13 @@
+[plugin]
+id = "lavallee/publication-evidence"
+version = "0.1.0"
+summary = "Hand a draft and its evidence to an editor without confusing review with publication."
+license = "MIT"
+requires_flip = ">=0.22"
+capabilities = ["definitions"]
+
+[exports]
+workflows = ["workflows/publication-handoff.toml"]
+skills = ["skills/publication-evidence/SKILL.md"]
+examples = ["examples/editor-handoff/"]
+docs = ["README.md", "templates/HANDOFF.md", "templates/EVIDENCE.md", "docs/tool-decisions.md"]

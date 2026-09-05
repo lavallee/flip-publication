@@ -1,0 +1,33 @@
+id = "publication-handoff"
+version = "0.1"
+summary = "Prepare an editorial handoff, inspect the actual rendered draft, and record what remains."
+entry = "select"
+
+[[phase]]
+id = "select"
+guide = "Name the draft, intended reader, receiving editor or publication, and current editorial state. Select only the evidence needed for this draft."
+produces = ["draft-and-recipient"]
+next = "audit"
+
+[[phase]]
+id = "audit"
+guide = "Use Flip's claim audit and doctor. Map factual passages to claim and source ids; retain material limits, calculations, and unresolved reporting."
+produces = ["evidence-map", "audit-result"]
+next = "prepare"
+
+[[phase]]
+id = "prepare"
+guide = "Fill the handoff template with pointers to the draft and evidence. Keep internal evidence separately from reader-facing copy. Review bibliography exports before sharing."
+produces = ["editorial-handoff"]
+next = "inspect"
+
+[[phase]]
+id = "inspect"
+guide = "Inspect the exact draft in its receiving renderer, including links, citations, tables, and phone layout. A local preview is recorded as a preview."
+produces = ["render-review"]
+next = "close"
+
+[[phase]]
+id = "close"
+guide = "Record the reviewed draft revision, actual editorial/publication state, remaining work and owner. Close the session. Publication uses the receiving project's authorized process."
+produces = ["cold-pickup-handoff"]

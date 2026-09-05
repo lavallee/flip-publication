@@ -1,0 +1,10 @@
+[
+  {
+    "id": "demo-methods",
+    "type": "report",
+    "title": "A fictional methods note",
+    "author": [{"family": "Example", "given": "Alex"}],
+    "issued": {"date-parts": [[2026]]},
+    "note": "Synthetic fixture; not a real source."
+  }
+]
