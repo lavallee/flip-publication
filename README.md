@@ -1,16 +1,18 @@
 # flip-publication
 
 Hand a researched draft to an editor with its evidence, limitations, and actual
-review state. This Flip plugin contains a workflow, an agent skill, templates,
+review state. This [Flip](https://lavallee.github.io/flip/) ([`lavallee/flip`](https://github.com/lavallee/flip))
+plugin contains a workflow, an agent skill, templates,
 and a synthetic citation example. It has no runtime dependencies or hooks.
 
 ## Use
 
-Requires Flip 0.22 or newer. From a checkout:
+Requires [Flip](https://lavallee.github.io/flip/) 0.22 or newer (`uv tool install flip-notebook`). Clone and link the plugin:
 
 ```sh
-flip plugin doctor /path/to/flip-publication
-flip plugin link /path/to/flip-publication
+git clone https://github.com/lavallee/flip-publication
+flip plugin doctor ./flip-publication
+flip plugin link ./flip-publication
 flip workflow show lavallee/publication-evidence/publication-handoff
 ```
 
